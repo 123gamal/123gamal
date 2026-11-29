@@ -1,4 +1,4 @@
-﻿name: Generate contribution snake
+name: Generate contribution snake
 
 on:
   schedule:
