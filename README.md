@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 ![Gamal Gad — cyan and purple animated wave banner](https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=Gamal%20Gad&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Computer%20Science%20Graduate%20%7C%20Cairo%2C%20Egypt&descAlignY=57&descSize=18&color=0:0d1117,12:00d4ff,66:7b2ff7,100:ff4fc3)
 
@@ -68,8 +68,8 @@ My repositories explore grounded retrieval, image understanding, model training,
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/123gamal/assistant-agent-for-doctors"><img src="https://github-readme-stats.vercel.app/api/pin/?username=123gamal&repo=assistant-agent-for-doctors&theme=tokyonight&hide_border=true" alt="Assistant Agent for Doctors repository card" width="100%" /></a></td>
-    <td width="50%" align="center"><a href="https://github.com/123gamal/future-university-egypt-domain-qa-llm"><img src="https://github-readme-stats.vercel.app/api/pin/?username=123gamal&repo=future-university-egypt-domain-qa-llm&theme=tokyonight&hide_border=true" alt="Future University Egypt domain QA and LLM repository card" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/123gamal/EKOA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=123gamal&repo=EKOA&theme=tokyonight&hide_border=true" alt="Enterprise Knowledge Operations Assistant repository card" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/123gamal/intelligent-interview-simulation-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=123gamal&repo=intelligent-interview-simulation-system&theme=tokyonight&hide_border=true" alt="Intelligent Interview Simulation System repository card" width="100%" /></a></td>
   </tr>
   <tr>
     <td width="50%" align="center"><a href="https://github.com/123gamal/autonomous-driving-behavioral-cloning"><img src="https://github-readme-stats.vercel.app/api/pin/?username=123gamal&repo=autonomous-driving-behavioral-cloning&theme=tokyonight&hide_border=true" alt="Autonomous Driving Behavioral Cloning repository card" width="100%" /></a></td>
@@ -125,4 +125,3 @@ My repositories explore grounded retrieval, image understanding, model training,
 *Thanks for stopping by — let’s build something useful together. ✨*
 
 </div>
-
